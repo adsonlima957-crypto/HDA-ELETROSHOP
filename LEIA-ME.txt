@@ -1,0 +1,34 @@
+HDA ELETROSHOP — SITE (novo visual)
+
+Como abrir:
+1. Extraia o ZIP e abra a pasta HDA_Eletroshop no Dreamweaver ou em qualquer editor.
+2. Abra index.html. Também dá para dar duplo clique nele para testar.
+   (As fontes vêm do Google Fonts: com internet ficam como no projeto; sem internet
+   o navegador usa Arial.)
+
+Estrutura:
+- index.html       Página principal: carrossel de banners, categorias, destaques, como comprar, loja
+- produtos.html    Catálogo com busca e filtro por categoria
+- servicos.html    Serviços
+- contatos.html    Contatos e formulário (envia a mensagem pelo WhatsApp)
+- css/style.css    Estilos (cores do Mercado Livre: amarelo #FFE600, azul #3483FA / #2968C8)
+- js/produtos.js   Lista de produtos, destaques, busca e filtros
+- js/site.js       Carrossel de banners
+- js/contato.js    Formulário de contato
+- img/             Imagens dos produtos
+
+Como adicionar um produto:
+Em js/produtos.js, copie um bloco da lista "produtos", troque os dados e coloque a foto
+em img/. Categorias: Eletrodomésticos, Eletrônicos e Acessórios (outra categoria nova
+precisa ser incluída em CATEGORIAS, no mesmo arquivo).
+Para mudar os 4 produtos da home, edite DESTAQUES (números da posição na lista, começando em 0).
+
+Como mudar os banners:
+Em index.html, procure <div class="carrossel">. Cada <div class="slide"> é um banner.
+
+Confira antes de publicar:
+- E-mail (contato@hdaeletroshop.com) e Instagram (@hdaeletroshop) são de exemplo.
+- Os preços aparecem se a API do Mercado Livre responder; senão, o site mostra
+  "Preço no Mercado Livre".
+- As fotos do notebook (parece ASUS) e do micro-ondas (parece Samsung) não combinam
+  com os produtos Lenovo e Brastemp.

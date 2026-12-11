@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Contatos | HDA Eletroshop</title>
+<meta name="description" content="HDA Eletroshop: eletrodomésticos e eletrônicos com atendimento direto no WhatsApp, em Bonsucesso, Rio de Janeiro.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<a class="skip" href="#principal">Ir para o conteúdo</a>
+<div class="util"><div class="wrap"><span>Atendimento de segunda a sexta, das 08h às 18h</span><span>Bonsucesso, Rio de Janeiro</span></div></div>
+<header class="topo">
+  <div class="wrap">
+    <a class="logo" href="index.html" aria-label="HDA Eletroshop, página principal"><i>HDA</i>Eletroshop</a>
+    <form class="busca" role="search" action="produtos.html" method="get">
+      <input id="busca" name="busca" type="search" placeholder="Buscar produtos, marcas e muito mais" aria-label="Buscar produtos">
+      <button type="submit" aria-label="Buscar"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="m20 20-4.2-4.2"/></svg></button>
+    </form>
+    <a class="btn btn-ink" href="https://wa.me/5521999829021?text=Ol%C3%A1!%20Vim%20pelo%20site%20da%20HDA%20Eletroshop." target="_blank" rel="noopener" aria-label="Chamar no WhatsApp"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v11H9l-5 4z"/></svg><span>Chamar no WhatsApp</span></a>
+  </div>
+</header>
+<nav class="menu" aria-label="Menu principal"><div class="wrap"><a href="index.html">Página principal</a><a href="produtos.html">Produtos</a><a href="servicos.html">Serviços</a><a href="contatos.html" aria-current="page">Contatos</a></div></nav>
+
+<main id="principal" class="wrap pagina">
+  <div class="migalha"><a href="index.html">Página principal</a> › Contatos</div>
+  <div class="topo-pagina"><div><h1 class="titulo-pagina">Contatos</h1><p>Fale com a HDA Eletroshop para tirar dúvidas ou conhecer os nossos serviços.</p></div></div>
+  <div class="contato-layout">
+    <section class="contato-info" style="padding-top:30px">
+      <h2>Estamos à disposição</h2>
+      <p>Responderemos no horário de atendimento.</p>
+      <div class="item"><b>WhatsApp</b><a href="https://wa.me/5521999829021?text=Ol%C3%A1!%20Vim%20pelo%20site%20da%20HDA%20Eletroshop." target="_blank" rel="noopener">(21) 99982-9021</a></div>
+      <div class="item"><b>E-mail</b><a href="mailto:contato@hdaeletroshop.com">contato@hdaeletroshop.com</a></div>
+      <div class="item"><b>Instagram</b><span>@hdaeletroshop</span></div>
+      <div class="item"><b>Endereço</b><span>Av. Teixeira de Castro, 91, Bonsucesso, Rio de Janeiro, RJ, 21040-112</span> <a href="https://www.google.com/maps/search/?api=1&query=Av.+Teixeira+de+Castro,+91,+Bonsucesso,+Rio+de+Janeiro" target="_blank" rel="noopener" style="color:var(--blue);font-weight:600">Ver no mapa</a></div>
+      <div class="item"><b>Horário</b><span>Segunda a sexta, das 08h às 18h</span></div>
+    </section>
+    <form class="formulario" onsubmit="enviarFormulario(event)">
+      <h2>Envie uma mensagem</h2>
+      <label>Nome<input name="nome" required placeholder="Seu nome" autocomplete="name"></label>
+      <label>E-mail<input name="email" type="email" required placeholder="seuemail@email.com" autocomplete="email"></label>
+      <label>Assunto<input name="assunto" required placeholder="Como podemos ajudar?"></label>
+      <label>Mensagem<textarea name="mensagem" required rows="5" placeholder="Digite sua mensagem"></textarea></label>
+      <button class="btn btn-wa" type="submit">Enviar pelo WhatsApp</button>
+      <p id="mensagemForm" role="status"></p>
+    </form>
+  </div>
+</main>
+
+<footer>
+  <div class="wrap cols">
+    <div><a class="logo" href="index.html"><i>HDA</i>Eletroshop</a><p>Sua loja de eletrodomésticos e eletrônicos.</p></div>
+    <div><h3>Institucional</h3><a href="produtos.html">Produtos</a><a href="servicos.html">Serviços</a><a href="contatos.html">Contatos</a></div>
+    <div><h3>Atendimento</h3><p>Segunda a sexta, das 08h às 18h</p><a href="https://wa.me/5521999829021" target="_blank" rel="noopener">WhatsApp (21) 99982-9021</a><p>Av. Teixeira de Castro, 91, Bonsucesso, Rio de Janeiro, RJ</p></div>
+  </div>
+  <div class="copy"><div class="wrap"><span>© 2026 HDA Eletroshop. Todos os direitos reservados.</span></div></div>
+</footer>
+<a class="flutuante" href="https://wa.me/5521999829021?text=Ol%C3%A1!%20Vim%20pelo%20site%20da%20HDA%20Eletroshop." target="_blank" rel="noopener" aria-label="Chamar no WhatsApp"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v11H9l-5 4z"/></svg></a>
+<script src="js/contato.js"></script>
+</body>
+</html>

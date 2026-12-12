@@ -246,3 +246,17 @@ footer .copy{border-top:1px solid var(--line)}
 @media(max-width:600px){.slide{padding:28px 20px 60px}.seta{display:none}.grade.quatro,.servicos-grade,.passos{grid-template-columns:1fr}.cats{gap:18px}footer .cols{grid-template-columns:1fr}}
 @media(prefers-reduced-motion:reduce){.slides{transition:none}}
 footer .cols a.logo{font-size:26px;color:var(--ink);margin:0 0 8px}
+
+/* ===== Produto exclusivo HDA ===== */
+.card .foto{position:relative}
+.selo-excl{position:absolute;top:12px;left:12px;background:#ffe600;color:#333;font:700 12px var(--text);padding:5px 10px;border-radius:4px;box-shadow:0 1px 2px #0003;z-index:1}
+.card.excl{box-shadow:0 0 0 2px #ffe600,0 2px 8px #0003}
+.s-excl{background:linear-gradient(110deg,#222 0%,#333 60%,#444 100%);color:#fff}.s-excl p{color:#e4e4e4}
+.s-excl .tile img{max-height:360px}
+.mosaico.um{grid-template-columns:1fr;grid-template-rows:420px}
+.etiqueta{display:inline-block;background:#ffe600;color:#333;font:700 13px var(--text);padding:5px 12px;border-radius:4px;margin-bottom:14px}
+@media(max-width:600px){.mosaico.um{grid-template-rows:300px}.s-excl .tile img{max-height:250px}}
+
+.ficha{list-style:none;padding:0;margin:4px 0 6px;font-size:14px;color:var(--ink)}
+.ficha li{position:relative;padding:3px 0 3px 22px}
+.ficha li::before{content:"";position:absolute;left:2px;top:9px;width:6px;height:11px;border:solid var(--green);border-width:0 2px 2px 0;transform:rotate(45deg) scale(.8);transform-origin:center}
